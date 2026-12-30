@@ -1,11 +1,14 @@
-👋 Hi, I'm Prashant Rana! 🎨👾
+👋 Hi, I'm Prashant Rana! 💻🎨
+I'm a Frontend Developer with 1 year of experience building responsive web applications and admin dashboards using React.js, TypeScript, and Tailwind CSS.
+Beyond frontend development, I have a strong foundation in Java and a creative side spanning 3D Modeling, Animation (Blender), and Game Development. I love blending clean logic with visual creativity—and I leverage AI-assisted development workflows to prototype, debug, and ship production features fast.
 
-I'm a passionate creator with a diverse skill set spanning Drawing, Designing, 3D Modeling, 3D Animation, Coding, Game Development, and Java. I thrive on bringing ideas to life—whether through visually stunning digital art, immersive game worlds, or well-optimized code.
+🛠️ Core Tech Stack
 
-I constantly seek new ways to improve and innovate, balancing creativity, logic, and efficiency. To push boundaries, I leverage AI-assisted development to streamline workflows, optimize performance, and enhance productivity—because great code is a mix of the right tools and endless curiosity.
-
-If you have something exciting in mind, let’s connect and create something awesome! 🚀
+• Frontend: React.js, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Bootstrap
+• Backend & Databases: REST APIs, MySQL, SQLite
+• Languages & Tools: Java, Git, Bitbucket, Postman, Blender
 
 📫 How to Reach Me
-📧 Email: prashantrana422@gmail.com
-💬 LinkedIn: https://www.linkedin.com/in/prashant-rana-29526a254
+
+• 📧 Email: prashantrana422@gmail.com
+• 💼 LinkedIn: https://www.linkedin.com/in/prashant-rana-29526a254
